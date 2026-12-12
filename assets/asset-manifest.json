@@ -1,0 +1,1249 @@
+[
+  {
+    "id": "rapid-royale",
+    "title": "Rapid Royale",
+    "provider": "Alea Partners",
+    "categories": [
+      "table"
+    ],
+    "file": "assets/games/rapid-royale.webp",
+    "source": "https://www.aleapartners.io/_astro/rapid-royale.CbvvPu0b_H8Dqy.webp",
+    "status": "official"
+  },
+  {
+    "id": "bergmann-roulette",
+    "title": "Bergmann Roulette",
+    "provider": "Alea Partners",
+    "categories": [
+      "table"
+    ],
+    "file": "assets/games/bergmann-roulette.webp",
+    "source": "https://www.aleapartners.io/_astro/bergmann-roulette.MaipfIZm_1SU4C6.webp",
+    "status": "official"
+  },
+  {
+    "id": "greyhound-races",
+    "title": "Greyhound Races",
+    "provider": "Alea Partners",
+    "categories": [],
+    "file": "assets/games/greyhound-races.webp",
+    "source": "https://www.aleapartners.io/_astro/greyhound-races.B1IJ2bdj_1NExlP.webp",
+    "status": "unused"
+  },
+  {
+    "id": "virtual-soccer",
+    "title": "Virtual Soccer",
+    "provider": "Alea Partners",
+    "categories": [],
+    "file": "assets/games/virtual-soccer.webp",
+    "source": "https://www.aleapartners.io/_astro/virtual-soccer.CCRbmrdT_VRUNU.webp",
+    "status": "unused"
+  },
+  {
+    "id": "spin4win",
+    "title": "Spin4Win",
+    "provider": "Alea Partners",
+    "categories": [
+      "table"
+    ],
+    "file": "assets/games/spin4win.webp",
+    "source": "https://www.aleapartners.io/_astro/spin4win.AI7xHslV_Z10i0sA.webp",
+    "status": "official"
+  },
+  {
+    "id": "my-lucky-6-classic-deluxe",
+    "title": "My Lucky 6 Classic Deluxe",
+    "provider": "Alea Partners",
+    "categories": [
+      "keno"
+    ],
+    "file": "assets/games/my-lucky-6-classic-deluxe.webp",
+    "source": "https://www.aleapartners.io/_astro/ml6-classic.DK0n6Z8w_HOtN.webp",
+    "status": "official"
+  },
+  {
+    "id": "my-lucky-6-blue-deluxe",
+    "title": "My Lucky 6 Blue Deluxe",
+    "provider": "Alea Partners",
+    "categories": [
+      "keno"
+    ],
+    "file": "assets/games/my-lucky-6-blue-deluxe.webp",
+    "source": "https://www.aleapartners.io/_astro/ml6-deluxe.Crv0_NNU_26NiLd.webp",
+    "status": "official"
+  },
+  {
+    "id": "my-lucky-6-instant-oriental",
+    "title": "My Lucky 6 Instant Oriental",
+    "provider": "Alea Partners",
+    "categories": [
+      "keno"
+    ],
+    "file": "assets/games/my-lucky-6-instant-oriental.webp",
+    "source": "https://www.aleapartners.io/_astro/ml6-instant-oriental.BMz8XFZ3_ZAR6LD.webp",
+    "status": "official"
+  },
+  {
+    "id": "my-lucky-6-instant-blue",
+    "title": "My Lucky 6 Instant Blue",
+    "provider": "Alea Partners",
+    "categories": [
+      "keno"
+    ],
+    "file": "assets/games/my-lucky-6-instant-blue.webp",
+    "source": "https://www.aleapartners.io/_astro/ml6-instant-blue.4BlH1z2v_1m3SQ4.webp",
+    "status": "official"
+  },
+  {
+    "id": "fortune-fan",
+    "title": "Fortune Fan",
+    "provider": "Alea Partners",
+    "categories": [
+      "crash"
+    ],
+    "file": "assets/games/fortune-fan.webp",
+    "source": "https://www.aleapartners.io/_astro/fortune-fan.NkB8WVPP_Z1kfM3H.webp",
+    "status": "official"
+  },
+  {
+    "id": "spin-the-bottle",
+    "title": "Spin the Bottle",
+    "provider": "Alea Partners",
+    "categories": [
+      "crash"
+    ],
+    "file": "assets/games/spin-the-bottle.webp",
+    "source": "https://www.aleapartners.io/_astro/spin-the-bottle.Ix29X4i0_ZIBTHW.webp",
+    "status": "official"
+  },
+  {
+    "id": "busy-bus-country",
+    "title": "Busy Bus Country",
+    "provider": "Alea Partners",
+    "categories": [
+      "crash"
+    ],
+    "file": "assets/games/busy-bus-country.webp",
+    "source": "https://www.aleapartners.io/_astro/busy-bus-country.v7Y6CATt_129VFG.webp",
+    "status": "official"
+  },
+  {
+    "id": "busy-bus",
+    "title": "Busy Bus",
+    "provider": "Alea Partners",
+    "categories": [
+      "crash"
+    ],
+    "file": "assets/games/busy-bus.webp",
+    "source": "https://www.aleapartners.io/_astro/busy-bus.CFSBeh2Y_1tbe7r.webp",
+    "status": "official"
+  },
+  {
+    "id": "keno-oriental",
+    "title": "Keno Oriental",
+    "provider": "Alea Partners",
+    "categories": [
+      "keno"
+    ],
+    "file": "assets/games/keno-oriental.webp",
+    "source": "https://www.aleapartners.io/_astro/keno-oriental.EJT1ihjJ_1lGx7u.webp",
+    "status": "official"
+  },
+  {
+    "id": "keno-space",
+    "title": "Keno Space",
+    "provider": "Alea Partners",
+    "categories": [
+      "keno"
+    ],
+    "file": "assets/games/keno-space.webp",
+    "source": "https://www.aleapartners.io/_astro/keno-space.sjJEZt9U_ZxQ4sO.webp",
+    "status": "official"
+  },
+  {
+    "id": "oriental-plinko",
+    "title": "Oriental Plinko",
+    "provider": "Alea Partners",
+    "categories": [
+      "crash",
+      "keno"
+    ],
+    "file": "assets/games/oriental-plinko.webp",
+    "source": "https://www.aleapartners.io/_astro/oriental-plinko.VEO8-yZI_2sDN8K.webp",
+    "status": "official"
+  },
+  {
+    "id": "space-plinko",
+    "title": "Space Plinko",
+    "provider": "Alea Partners",
+    "categories": [
+      "crash",
+      "keno"
+    ],
+    "file": "assets/games/space-plinko.webp",
+    "source": "https://www.aleapartners.io/_astro/space-plinko.CiIsU8jI_186I0Y.webp",
+    "status": "official"
+  },
+  {
+    "id": "dragon-ride",
+    "title": "Dragon Ride",
+    "provider": "Alea Partners",
+    "categories": [
+      "crash",
+      "jackpot"
+    ],
+    "file": "assets/games/dragon-ride.webp",
+    "source": "https://www.aleapartners.io/_astro/dragon-ride.D2mYFKKC_Z2k3EVG.webp",
+    "status": "official"
+  },
+  {
+    "id": "rocket-rush",
+    "title": "Rocket Rush",
+    "provider": "Alea Partners",
+    "categories": [
+      "crash"
+    ],
+    "file": "assets/games/rocket-rush.webp",
+    "source": "https://www.aleapartners.io/_astro/rocket-rush.B29Afjb6_1D0rqJ.webp",
+    "status": "official"
+  },
+  {
+    "id": "crash",
+    "title": "Crash",
+    "provider": "Alea Partners",
+    "categories": [
+      "crash"
+    ],
+    "file": "assets/games/crash.webp",
+    "source": "https://www.aleapartners.io/_astro/crash.DaER57l8_1bFzHp.webp",
+    "status": "official"
+  },
+  {
+    "id": "happy-machine",
+    "title": "Happy Machine",
+    "provider": "Alea Partners",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/happy-machine.webp",
+    "source": "https://www.aleapartners.io/_astro/happy-machine.DCQyOTaw_YYsHY.webp",
+    "status": "official"
+  },
+  {
+    "id": "monkey-king",
+    "title": "Monkey King",
+    "provider": "Alea Partners",
+    "categories": [
+      "top",
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/monkey-king.webp",
+    "source": "https://www.aleapartners.io/_astro/monkey-king.DFLRYtPH_2l3HqK.webp",
+    "status": "official"
+  },
+  {
+    "id": "might-of-poseidon",
+    "title": "Might of Poseidon",
+    "provider": "Alea Partners",
+    "categories": [
+      "top",
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/might-of-poseidon.webp",
+    "source": "https://www.aleapartners.io/_astro/might-of-poseidon.Nt2TLzJV_2l46Fw.webp",
+    "status": "official"
+  },
+  {
+    "id": "sweet-diamond-reels",
+    "title": "Sweet Diamond Reels",
+    "provider": "Alea Partners",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/sweet-diamond-reels.webp",
+    "source": "https://www.aleapartners.io/_astro/sweet-diamond-reels.vysqiKme_21Cqz5.webp",
+    "status": "official"
+  },
+  {
+    "id": "diamond-fruits",
+    "title": "Diamond Fruits",
+    "provider": "Alea Partners",
+    "categories": [
+      "top",
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/diamond-fruits.webp",
+    "source": "https://www.aleapartners.io/_astro/diamond-fruits.BGZpdKRH_1N6Yxg.webp",
+    "status": "official"
+  },
+  {
+    "id": "circus-respin",
+    "title": "Circus Respin",
+    "provider": "Alea Partners",
+    "categories": [
+      "top",
+      "slots"
+    ],
+    "file": "assets/games/circus-respin.webp",
+    "source": "https://www.aleapartners.io/_astro/circus-respin.9x0Ryiv-_DzxGx.webp",
+    "status": "official"
+  },
+  {
+    "id": "book-of-tutankhamun",
+    "title": "Book of Tutankhamun",
+    "provider": "Alea Partners",
+    "categories": [
+      "top",
+      "slots",
+      "ancient"
+    ],
+    "file": "assets/games/book-of-tutankhamun.webp",
+    "source": "https://www.aleapartners.io/_astro/book-of-tutankhamun.D6Npq5iM_ZVErDK.webp",
+    "status": "official"
+  },
+  {
+    "id": "royal-strike",
+    "title": "Royal Strike",
+    "provider": "Alea Partners",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/royal-strike.webp",
+    "source": "https://www.aleapartners.io/_astro/royal-strike.CT312NA5_Z10TWrb.webp",
+    "status": "official"
+  },
+  {
+    "id": "banana-joker",
+    "title": "Banana Joker",
+    "provider": "Alea Partners",
+    "categories": [
+      "top",
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/banana-joker.webp",
+    "source": "https://www.aleapartners.io/_astro/banana-joker._7JtDBjC_Z21T8rE.webp",
+    "status": "official"
+  },
+  {
+    "id": "banana-joker-gold",
+    "title": "Banana Joker Gold",
+    "provider": "Alea Partners",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/banana-joker-gold.webp",
+    "source": "https://www.aleapartners.io/_astro/banana-joker-gold.B46ZWE8D_Z1t2fzF.webp",
+    "status": "official"
+  },
+  {
+    "id": "piggy-bank",
+    "title": "Piggy Bank",
+    "provider": "Alea Partners",
+    "categories": [
+      "top",
+      "slots",
+      "fruits",
+      "jackpot"
+    ],
+    "file": "assets/games/piggy-bank.webp",
+    "source": "https://www.aleapartners.io/_astro/piggy-bank.DfKphgCv_T8cKA.webp",
+    "status": "official"
+  },
+  {
+    "id": "hot-clover-10",
+    "title": "Hot Clover 10",
+    "provider": "Alea Partners",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/hot-clover-10.webp",
+    "source": "https://www.aleapartners.io/_astro/hot-clover-10.DAka3LKh_ByxxY.webp",
+    "status": "official"
+  },
+  {
+    "id": "hot-clover-20",
+    "title": "Hot Clover 20",
+    "provider": "Alea Partners",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/hot-clover-20.webp",
+    "source": "https://www.aleapartners.io/_astro/hot-clover-20.BXNHk6DB_Vagql.webp",
+    "status": "official"
+  },
+  {
+    "id": "hot-clover-40",
+    "title": "Hot Clover 40",
+    "provider": "Alea Partners",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/hot-clover-40.webp",
+    "source": "https://www.aleapartners.io/_astro/hot-clover-40.ooTezPxo_27oSpR.webp",
+    "status": "official"
+  },
+  {
+    "id": "hot-clover-60",
+    "title": "Hot Clover 60",
+    "provider": "Alea Partners",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/hot-clover-60.webp",
+    "source": "https://www.aleapartners.io/_astro/hot-clover-60.W1QtQpgD_1Qb5aL.webp",
+    "status": "official"
+  },
+  {
+    "id": "hot-clover-100",
+    "title": "Hot Clover 100",
+    "provider": "Alea Partners",
+    "categories": [
+      "top",
+      "slots",
+      "fruits",
+      "jackpot"
+    ],
+    "file": "assets/games/hot-clover-100.webp",
+    "source": "https://www.aleapartners.io/_astro/hot-clover-100.Co_w0DwQ_1XxAEd.webp",
+    "status": "official"
+  },
+  {
+    "id": "tesla-magic-numbers",
+    "title": "Tesla Magic Numbers",
+    "provider": "Alea Partners",
+    "categories": [
+      "top",
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/tesla-magic-numbers.webp",
+    "source": "https://www.aleapartners.io/_astro/tesla-magic-numbers.BZzN99_Z_24MA9j.webp",
+    "status": "official"
+  },
+  {
+    "id": "book-of-the-witch",
+    "title": "Book of the Witch",
+    "provider": "Alea Partners",
+    "categories": [
+      "top",
+      "slots",
+      "ancient"
+    ],
+    "file": "assets/games/book-of-the-witch.webp",
+    "source": "https://www.aleapartners.io/_astro/book-of-the-witch.DfdcLUFc_20wpz3.webp",
+    "status": "official"
+  },
+  {
+    "id": "mark-of-odin",
+    "title": "Mark of Odin",
+    "provider": "Alea Partners",
+    "categories": [
+      "top",
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/mark-of-odin.webp",
+    "source": "https://www.aleapartners.io/_astro/mark-of-odin.DpUJWfZx_ZVFs83.webp",
+    "status": "official"
+  },
+  {
+    "id": "banner-welcome",
+    "title": "WELCOME TO SXDRAGON",
+    "file": "assets/banners/welcome.svg",
+    "source": "Generated neutral demonstration banner",
+    "status": "placeholder"
+  },
+  {
+    "id": "banner-jackpot-season",
+    "title": "THREE JACKPOT LEVELS",
+    "file": "assets/banners/jackpot-season.svg",
+    "source": "Generated neutral demonstration banner",
+    "status": "placeholder"
+  },
+  {
+    "id": "banner-new-games",
+    "title": "NEW GAMES EVERY MONTH",
+    "file": "assets/banners/new-games.svg",
+    "source": "Generated neutral demonstration banner",
+    "status": "placeholder"
+  },
+  {
+    "id": "banner-tournaments",
+    "title": "WEEKLY TOURNAMENTS",
+    "file": "assets/banners/tournaments.svg",
+    "source": "Generated neutral demonstration banner",
+    "status": "placeholder"
+  },
+  {
+    "id": "a-night-out",
+    "title": "A Night Out",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots"
+    ],
+    "file": "assets/games/a-night-out.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "age-of-egypt",
+    "title": "Age of Egypt",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient"
+    ],
+    "file": "assets/games/age-of-egypt.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "age-of-the-gods-book-of-oracle",
+    "title": "Age of the Gods: Book of Oracle",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/age-of-the-gods-book-of-oracle.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "age-of-the-gods-epic-troy",
+    "title": "Age of the Gods: Epic Troy",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/age-of-the-gods-epic-troy.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "age-of-the-gods-glorious-griffin",
+    "title": "Age of the Gods: Glorious Griffin",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/age-of-the-gods-glorious-griffin.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "age-of-the-gods-god-of-storms",
+    "title": "Age of the Gods: God of Storms",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/age-of-the-gods-god-of-storms.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "age-of-the-gods-god-of-storms-ii",
+    "title": "Age of the Gods: God of Storms II",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/age-of-the-gods-god-of-storms-ii.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "age-of-the-gods-goddess-of-wisdom",
+    "title": "Age of the Gods: Goddess of Wisdom",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/age-of-the-gods-goddess-of-wisdom.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "age-of-the-gods-king-of-olympus",
+    "title": "Age of the Gods: King of Olympus",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/age-of-the-gods-king-of-olympus.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "age-of-the-gods-prince-of-olympus",
+    "title": "Age of the Gods: Prince of Olympus",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/age-of-the-gods-prince-of-olympus.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "age-of-the-gods-ruler-of-the-sky",
+    "title": "Age of the Gods: Ruler of the Sky",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/age-of-the-gods-ruler-of-the-sky.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "age-of-the-gods-wonder-warriors",
+    "title": "Age of the Gods: Wonder Warriors",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient",
+      "jackpot"
+    ],
+    "file": "assets/games/age-of-the-gods-wonder-warriors.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "archer",
+    "title": "Archer",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots"
+    ],
+    "file": "assets/games/archer.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "arowanas-luck",
+    "title": "Arowanas Luck",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/arowanas-luck.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "atlantis-queen",
+    "title": "Atlantis Queen",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots"
+    ],
+    "file": "assets/games/atlantis-queen.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "bai-shi",
+    "title": "Bai Shi",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "asian",
+      "animals"
+    ],
+    "file": "assets/games/bai-shi.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "bao-zhu-xuan-tian",
+    "title": "Bao Zhu Xuan Tian",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/bao-zhu-xuan-tian.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "berry-berry-bonanza",
+    "title": "Berry Berry Bonanza",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/berry-berry-bonanza.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "big-buffalo",
+    "title": "Big Buffalo",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "animals"
+    ],
+    "file": "assets/games/big-buffalo.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "big-lion",
+    "title": "Big Lion",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "animals"
+    ],
+    "file": "assets/games/big-lion.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "blue-wizard",
+    "title": "Blue Wizard",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots"
+    ],
+    "file": "assets/games/blue-wizard.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "bonus-bears",
+    "title": "Bonus Bears",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "animals"
+    ],
+    "file": "assets/games/bonus-bears.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "buffalo-blitz",
+    "title": "Buffalo Blitz",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots",
+      "animals"
+    ],
+    "file": "assets/games/buffalo-blitz.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "buffalo-blitz-2",
+    "title": "Buffalo Blitz 2",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "animals"
+    ],
+    "file": "assets/games/buffalo-blitz-2.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "buffalo-lightning",
+    "title": "Buffalo Lightning",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "animals"
+    ],
+    "file": "assets/games/buffalo-lightning.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "cherry-love",
+    "title": "Cherry Love",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots"
+    ],
+    "file": "assets/games/cherry-love.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "classic-roulette",
+    "title": "Classic Roulette",
+    "provider": "PT Gaming",
+    "categories": [
+      "table"
+    ],
+    "file": "assets/games/classic-roulette.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "crazy-7",
+    "title": "Crazy 7",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/crazy-7.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "dolphin-reef",
+    "title": "Dolphin Reef",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots"
+    ],
+    "file": "assets/games/dolphin-reef.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "dragon-bond",
+    "title": "Dragon Bond",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/dragon-bond.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "fish-prawn-crab",
+    "title": "Fish Prawn Crab",
+    "provider": "PT Gaming",
+    "categories": [
+      "table"
+    ],
+    "file": "assets/games/fish-prawn-crab.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "football-scratch",
+    "title": "Football Scratch",
+    "provider": "PT Gaming",
+    "categories": [
+      "scratch"
+    ],
+    "file": "assets/games/football-scratch.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "fortune-dragon",
+    "title": "Fortune Dragon",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/fortune-dragon.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "fortune-ox",
+    "title": "Fortune Ox",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/fortune-ox.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "fortune-rabbit",
+    "title": "Fortune Rabbit",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/fortune-rabbit.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "fu-farm",
+    "title": "Fu Farm",
+    "provider": "PT Gaming",
+    "categories": [
+      "fish"
+    ],
+    "file": "assets/games/fu-farm.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "fu-fish",
+    "title": "Fu Fish",
+    "provider": "PT Gaming",
+    "categories": [
+      "fish"
+    ],
+    "file": "assets/games/fu-fish.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "fu-fruits",
+    "title": "Fu Fruits",
+    "provider": "PT Gaming",
+    "categories": [
+      "fish"
+    ],
+    "file": "assets/games/fu-fruits.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "gaelic-luck",
+    "title": "Gaelic Luck",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots"
+    ],
+    "file": "assets/games/gaelic-luck.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "geisha-story",
+    "title": "Geisha Story",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/geisha-story.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "gem-queen",
+    "title": "Gem Queen",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient"
+    ],
+    "file": "assets/games/gem-queen.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "go-gold",
+    "title": "Go Gold",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/go-gold.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "god-of-wealth",
+    "title": "God of Wealth",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/god-of-wealth.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "halloween-fortune",
+    "title": "Halloween Fortune",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots"
+    ],
+    "file": "assets/games/halloween-fortune.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "haunted-house",
+    "title": "Haunted House",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots"
+    ],
+    "file": "assets/games/haunted-house.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "highway-kings",
+    "title": "Highway Kings",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots"
+    ],
+    "file": "assets/games/highway-kings.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "infinity-dragon",
+    "title": "Infinity Dragon",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/infinity-dragon.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "jacks-or-better",
+    "title": "Jacks Or Better",
+    "provider": "PT Gaming",
+    "categories": [
+      "table"
+    ],
+    "file": "assets/games/jacks-or-better.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "long-long-long",
+    "title": "Long Long Long",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/long-long-long.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "mighty-sevens",
+    "title": "Mighty Sevens",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/mighty-sevens.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "premium-european-roulette",
+    "title": "Premium European Roulette",
+    "provider": "PT Gaming",
+    "categories": [
+      "table"
+    ],
+    "file": "assets/games/premium-european-roulette.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "queen-of-bounty",
+    "title": "Queen Of Bounty",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots"
+    ],
+    "file": "assets/games/queen-of-bounty.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "ready-set-cash",
+    "title": "Ready, Set, CASH!",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "fruits"
+    ],
+    "file": "assets/games/ready-set-cash.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "red-black",
+    "title": "Red Black",
+    "provider": "PT Gaming",
+    "categories": [
+      "table"
+    ],
+    "file": "assets/games/red-black.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "roma",
+    "title": "Roma",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "ancient"
+    ],
+    "file": "assets/games/roma.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "santa-mania",
+    "title": "Santa Mania",
+    "provider": "Crown Play",
+    "categories": [
+      "crash"
+    ],
+    "file": "assets/games/santa-mania.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "super-lion",
+    "title": "Super Lion",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots",
+      "animals"
+    ],
+    "file": "assets/games/super-lion.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "three-card-brag",
+    "title": "Three Card Brag",
+    "provider": "PT Gaming",
+    "categories": [
+      "table"
+    ],
+    "file": "assets/games/three-card-brag.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "three-monkeys",
+    "title": "Three Monkeys",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "animals",
+      "asian"
+    ],
+    "file": "assets/games/three-monkeys.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "wild-lava-scratch",
+    "title": "Wild Lava Scratch",
+    "provider": "PT Gaming",
+    "categories": [
+      "scratch"
+    ],
+    "file": "assets/games/wild-lava-scratch.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "zhao-cai-jin-bao-2",
+    "title": "Zhao Cai Jin Bao 2",
+    "provider": "PT Gaming",
+    "categories": [
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/zhao-cai-jin-bao-2.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "zhao-cai-jin-bao-jackpot",
+    "title": "Zhao Cai Jin Bao Jackpot",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots",
+      "asian",
+      "jackpot"
+    ],
+    "file": "assets/games/zhao-cai-jin-bao-jackpot.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  },
+  {
+    "id": "zhao-cai-tong-zi",
+    "title": "Zhao Cai Tong Zi",
+    "provider": "PT Gaming",
+    "categories": [
+      "top",
+      "slots",
+      "asian"
+    ],
+    "file": "assets/games/zhao-cai-tong-zi.webp",
+    "source": "SXDragon site (sxdragon-site-games)",
+    "status": "site"
+  }
+]
